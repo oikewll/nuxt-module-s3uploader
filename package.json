@@ -1,0 +1,54 @@
+{
+  "name": "nuxt-s3-upload",
+  "version": "0.1.0",
+  "description": "Nuxt module for S3 file uploads — supports S3-compatible services (MinIO, Cloudflare R2, etc.)",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./runtime/*": {
+      "types": "./runtime/*",
+      "import": "./runtime/*"
+    }
+  },
+  "files": [
+    "dist",
+    "runtime"
+  ],
+  "repository": "https://github.com/oikewll/nuxt-s3-upload",
+  "license": "MIT",
+  "author": "oikewll",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.981.0",
+    "@aws-sdk/s3-request-presigner": "^3.981.0"
+  },
+  "devDependencies": {
+    "@nuxt/kit": "latest",
+    "@nuxt/test-utils": "latest",
+    "nuxt": "latest",
+    "typescript": "latest",
+    "unbuild": "latest",
+    "vitest": "^3.2.4"
+  },
+  "scripts": {
+    "build": "unbuild",
+    "dev:prepare": "nuxt generate -c playground/nuxt.config.ts",
+    "dev": "nuxt dev playground",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "nuxt",
+    "s3",
+    "upload",
+    "plugin",
+    "minio",
+    "cloudflare-r2",
+    "aws"
+  ]
+}
