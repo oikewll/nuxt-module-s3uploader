@@ -19,9 +19,16 @@
     "dist",
     "runtime"
   ],
-  "repository": "https://github.com/oikewll/nuxt-s3-upload",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oikewll/nuxt-module-s3uploader.git"
+  },
+  "homepage": "https://github.com/oikewll/nuxt-module-s3uploader#readme",
+  "bugs": {
+    "url": "https://github.com/oikewll/nuxt-module-s3uploader/issues"
+  },
   "license": "MIT",
-  "author": "oikewll",
+  "author": "oikewll <dev@oikewll.com>",
   "dependencies": {
     "@aws-sdk/client-s3": "^3.981.0",
     "@aws-sdk/s3-request-presigner": "^3.981.0"
